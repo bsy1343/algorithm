@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T15:05:19.447Z",
-  "totalCount": 163,
+  "fetchedAt": "2026-12-02T15:05:31.265Z",
+  "totalCount": 195,
   "companies": [
     "당근",
     "현대오토에버",
@@ -159,13 +159,13 @@
     {
       "company": "SK하이닉스",
       "companyId": "skhynix",
-      "title": "[11월] 월간 hy-way(경력) D-5 SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digital Design(Back-end),HBM Digital Desi",
+      "title": "[11월] 월간 hy-way(경력) D-4 SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digital Design(Back-end),HBM Digital Desi",
       "department": "",
       "location": "",
       "deadline": "2026-12-07",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262558",
-      "_raw": "[11월] 월간 hy-way(경력) 2026년 11월 24일(화) ~ 2026년 12월 07일(월) D-5 SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digit",
+      "_raw": "[11월] 월간 hy-way(경력) 2026년 11월 24일(화) ~ 2026년 12월 07일(월) D-4 SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digit",
       "_employmentType": "정규"
     },
     {
@@ -331,22 +331,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
-      "department": "TVING / 정보보안",
-      "location": "서울",
-      "deadline": "2026-12-20",
-      "deadlineTime": "23:00",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[티빙] 개인정보보호 담당 경력채용",
       "department": "TVING / 정보보안",
       "location": "서울",
       "deadline": "2026-12-20",
       "deadlineTime": "23:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125041139"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
+      "department": "TVING / 정보보안",
+      "location": "서울",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:00",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -415,6 +415,306 @@
       "url": "https://www.skcareers.com/Recruit/Detail/R262417",
       "_raw": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
       "_employmentType": "정규"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Service Security Engineer - 글로벌 보안 취약점 진단 관리",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/247148"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Security Strategy - 글로벌 보안 체계 고도화",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/247146"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[EnIT] Solution Architect - 글로벌 Microsoft 365 운영 및 멀티테넌트 관리",
+      "department": "Enterprise IT",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/246229"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Security Strategy - 글로벌 개인정보보호 담당",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/246190"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDV] Embedded SW Platform Developer - 클래식 오토사 툴 개발 (mobilgene C Studio/RTE Generator)",
+      "department": "SDV(차량전장SW)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/245062"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Infra Security Engineer - 퍼블릭클라우드 보안 Technical Architect",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/245051"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Solution Architect - AI플랫폼 연구개발 아키텍트",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/243073"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Database Administrator - DBMS 운영/관리 DBA ",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/241829"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Security Engineer - 클라우드 보안성 검토 및 관리",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/240485"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDV] Embedded SW Platform Developer - 진단/Crypto 모듈 개발",
+      "department": "SDV(차량전장SW)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/238649"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDV] Embedded SW Platform Developer - Classic Autosar 통신 스택 개발",
+      "department": "SDV(차량전장SW)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/238644"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDV] Embedded SW Platform Developer - OS/Mode 모듈 개발 및 플랫폼 개발",
+      "department": "SDV(차량전장SW)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/238637"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[EnIT] IT PM - 서비스 Robot PM 및 필드/HW/SW 엔지니어",
+      "department": "Enterprise IT",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/238037"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (FI)",
+      "department": "Enterprise IT",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/238027"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Service Strategy - Robot 플랫폼 기술 기획",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/235625"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] RX 기술 리더(팀장)",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/233221"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[EnIT] Solution Architect - ERP 컨설팅(Canias 경험 무관 / ERP 경력자 채용)",
+      "department": "Enterprise IT",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/232234"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] AI Engineer - Physical AI Engineer",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/229348"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDx] Data Engineer - Robot Data Engineer",
+      "department": "SDx(스마트제조)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/229073"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] IDC Architect - 데이터센터 설비 기획 및 운영 (전기/기계/소방/안전)",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/226439"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDx] IT PM - Robot Field Application Engineer",
+      "department": "SDx(스마트제조)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/225007"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDx] Service Engineer - 스마트팩토리 시스템(스마트태그) 개발 및 운영",
+      "department": "SDx(스마트제조)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/221287"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDx] Backend Developer - Robot/Smart Factory",
+      "department": "SDx(스마트제조)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/220755"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[SDx] Platform Developer - Robot",
+      "department": "SDx(스마트제조)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/220742"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Service Security Engineer - DAST 솔루션 운영 및 피싱 모의해킹 플랫폼 운영",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/215441"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[EnIT] Solution Architect - SAP ERP 운영 (SuccessFactors)",
+      "department": "Enterprise IT",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/213899"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+      "department": "Enterprise IT",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/213503"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] AI Engineer - AI Researcher",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/210274"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] AI Engineer - AI Agent 엔지니어",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/210269"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] AI Engineer - LLM 엔지니어",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/210263"
     },
     {
       "company": "SK AX",
@@ -689,6 +989,16 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
+      "title": "[경력] 레드팀 보안엔지니어",
+      "department": "CJ올리브네트웍스 / 정보보안",
+      "location": "서울",
+      "deadline": "2027-01-04",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261201041145"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
       "title": "[경력] CJ ONE 회원 서비스 백엔드 개발자",
       "department": "CJ올리브네트웍스 / 백엔드개발",
       "location": "서울",
@@ -776,6 +1086,15 @@
       "location": "SEOUL",
       "deadline": "",
       "url": "https://about.daangn.com?gh_jid=5296522003"
+    },
+    {
+      "company": "당근",
+      "companyId": "daangn",
+      "title": "Software Engineer, Backend (인턴) - 서비스 코어 (지도)",
+      "department": "",
+      "location": "SEOUL",
+      "deadline": "",
+      "url": "https://about.daangn.com?gh_jid=8220771003"
     },
     {
       "company": "당근",
@@ -1377,7 +1696,7 @@
       "deadline": "",
       "deadlineTime": "",
       "url": "https://toss.im/career/job-detail?job_id=7734083003",
-      "_raw": "Node.js Developer 개발 ・ Typescript ・ Nest.js ・ Node.js 토스 플레이스",
+      "_raw": "Node.js Developer 개발 ・ Typescript ・ Nest.js ・ Node.js 토스",
       "_employmentType": ""
     },
     {

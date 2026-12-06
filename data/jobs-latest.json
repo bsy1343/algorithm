@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T15:05:19.669Z",
-  "totalCount": 142,
+  "fetchedAt": "2026-12-06T15:05:48.817Z",
+  "totalCount": 136,
   "companies": [
     "당근",
     "현대오토에버",
@@ -29,42 +29,6 @@
       "deadline": "2026-10-29",
       "deadlineTime": "18:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20250619029686"
-    },
-    {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[네이버웹툰] Jr. IT Ops Engineer (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.16 ~ 2026.12.06",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-06",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[네이버웹툰] Jr. IT Ops Engineer (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.16 ~ 2026.12.06",
-      "_employmentType": ""
-    },
-    {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer 모집 부서 Tech 모집 분야 AI/ML 모집 경력 신입 근로 조건 정규 모집 기간 2026.11.25 ~ 2026.12.06",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-06",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer 모집 부서 Tech 모집 분야 AI/ML 모집 경력 신입 근로 조건 정규 모집 기간 2026.11.25 ~ 2026.12.06",
-      "_employmentType": ""
-    },
-    {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development) 모집 부서 Tech 모집 분야 Backend 모집 경력 신입 근로 조건 정규 모집 기간 2026.11.16 ~ 2026.12.06",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-06",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development) 모집 부서 Tech 모집 분야 Backend 모집 경력 신입 근로 조건 정규 모집 기간 2026.11.16 ~ 2026.12.06",
-      "_employmentType": ""
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -149,13 +113,13 @@
     {
       "company": "SK하이닉스",
       "companyId": "skhynix",
-      "title": "[11월] 월간 hy-way(경력) D-1 SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digital Design(Back-end),HBM Digital Desi",
+      "title": "[11월] 월간 hy-way(경력) D-DAY SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digital Design(Back-end),HBM Digital De",
       "department": "",
       "location": "",
       "deadline": "2026-12-07",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262558",
-      "_raw": "[11월] 월간 hy-way(경력) 2026년 11월 24일(화) ~ 2026년 12월 07일(월) D-1 SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digit",
+      "_raw": "[11월] 월간 hy-way(경력) 2026년 11월 24일(화) ~ 2026년 12월 07일(월) D-DAY SK하이닉스 Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Dig",
       "_employmentType": "정규"
     },
     {
@@ -321,22 +285,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
-      "department": "TVING / 정보보안",
-      "location": "서울",
-      "deadline": "2026-12-20",
-      "deadlineTime": "23:00",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[티빙] 개인정보보호 담당 경력채용",
       "department": "TVING / 정보보안",
       "location": "서울",
       "deadline": "2026-12-20",
       "deadlineTime": "23:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125041139"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
+      "department": "TVING / 정보보안",
+      "location": "서울",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:00",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -813,22 +777,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] SAP 모듈 컨설턴트",
-      "department": "CJ올리브네트웍스 / SAP 컨설턴트",
-      "location": "서울",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[경력] SAP PP 운영/개발",
       "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
       "location": "서울",
       "deadline": "2026-12-31",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20231030020572"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] SAP 모듈 컨설턴트",
+      "department": "CJ올리브네트웍스 / SAP 컨설턴트",
+      "location": "서울",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
     },
     {
       "company": "SK AX",
@@ -1095,33 +1059,6 @@
       "location": "SEOUL",
       "deadline": "",
       "url": "https://about.daangn.com?gh_jid=8220771003"
-    },
-    {
-      "company": "당근",
-      "companyId": "daangn",
-      "title": "Software Engineer, Backend (채용전환형 인턴) - 피드 인프라",
-      "department": "",
-      "location": "SEOUL",
-      "deadline": "",
-      "url": "https://about.daangn.com?gh_jid=8201153003"
-    },
-    {
-      "company": "당근",
-      "companyId": "daangn",
-      "title": "Software Engineer, Backend (채용전환형 인턴) - 나의당근",
-      "department": "",
-      "location": "SEOUL",
-      "deadline": "",
-      "url": "https://about.daangn.com?gh_jid=8201152003"
-    },
-    {
-      "company": "당근",
-      "companyId": "daangn",
-      "title": "Software Engineer, Backend (채용전환형 인턴) - 커뮤니티",
-      "department": "",
-      "location": "SEOUL",
-      "deadline": "",
-      "url": "https://about.daangn.com?gh_jid=8201151003"
     },
     {
       "company": "당근",

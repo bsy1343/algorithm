@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-07T15:05:07.963Z",
-  "totalCount": 141,
+  "fetchedAt": "2026-12-08T15:05:16.109Z",
+  "totalCount": 145,
   "companies": [
     "당근",
     "현대오토에버",
@@ -33,62 +33,12 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] 데이터센터 구축사업 PM/PL",
-      "department": "CJ올리브네트웍스 / PM(Project Manager)",
-      "location": "전국",
-      "deadline": "2026-12-07",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261118040638"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] 취약점 진단 및 모의해킹",
-      "department": "CJ올리브네트웍스 / 모의해킹",
+      "title": "[경력] CJ ONE 회원 서비스 백엔드 개발자",
+      "department": "CJ올리브네트웍스 / 백엔드개발",
       "location": "서울",
-      "deadline": "2026-12-07",
+      "deadline": "2026-12-09",
       "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260914039586"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] SQL Server DBA",
-      "department": "CJ올리브네트웍스 / DBA",
-      "location": "서울",
-      "deadline": "2026-12-07",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261113041109"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] 클라우드 보안 엔지니어",
-      "department": "CJ올리브네트웍스 / 퍼블릭클라우드 보안",
-      "location": "서울",
-      "deadline": "2026-12-07",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260605038232"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] Technical Architect",
-      "department": "CJ올리브네트웍스 / 프로젝트 TA",
-      "location": "서울",
-      "deadline": "2026-12-07",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] 비지니스 컨설턴트",
-      "department": "CJ올리브네트웍스 / IT컨설팅",
-      "location": "서울",
-      "deadline": "2026-12-07",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240621025227"
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261111040625"
     },
     {
       "company": "네이버",
@@ -361,6 +311,26 @@
       "url": "https://www.skcareers.com/Recruit/Detail/R262417",
       "_raw": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
       "_employmentType": "정규"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[Tech] Security Strategy - 클라우드 보안체계 구축 및 고도화",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/247832"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[EnIT] 그룹웨어(오토웨이) 포탈 아키텍처 설계 및 개발/운영",
+      "department": "Enterprise IT",
+      "location": "",
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59",
+      "url": "https://career.hyundai-autoever.com/ko/o/247830"
     },
     {
       "company": "현대오토에버",
@@ -769,22 +739,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] SAP PP 운영/개발",
-      "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
-      "location": "서울",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20231030020572"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[경력] SAP 모듈 컨설턴트",
       "department": "CJ올리브네트웍스 / SAP 컨설턴트",
       "location": "서울",
       "deadline": "2026-12-31",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] SAP PP 운영/개발",
+      "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
+      "location": "서울",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20231030020572"
     },
     {
       "company": "SK AX",
@@ -943,6 +913,18 @@
       "_employmentType": "정규"
     },
     {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "보안 기술 엔지니어 티맵모빌리티 정보보안",
+      "department": "",
+      "location": "",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262516",
+      "_raw": "보안 기술 엔지니어 2026년 11월 16일(월) ~ 2026년 12월 31일(목) 티맵모빌리티 정보보안",
+      "_employmentType": "정규"
+    },
+    {
       "company": "SKT",
       "companyId": "skt",
       "title": "이동통신 코어망 장비 개발 및 검증 전문가 SK텔레콤 Infra/Core Infra",
@@ -1003,12 +985,42 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] CJ ONE 회원 서비스 백엔드 개발자",
-      "department": "CJ올리브네트웍스 / 백엔드개발",
+      "title": "[경력] Technical Architect",
+      "department": "CJ올리브네트웍스 / 프로젝트 TA",
       "location": "서울",
-      "deadline": "2027-01-31",
+      "deadline": "2027-01-05",
       "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261111040625"
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] 네트워크/OT 보안 엔지니어",
+      "department": "CJ올리브네트웍스 / 정보보호(보안)",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] SQL Server DBA",
+      "department": "CJ올리브네트웍스 / DBA",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261113041109"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] 클라우드 보안 엔지니어",
+      "department": "CJ올리브네트웍스 / 퍼블릭클라우드 보안",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260605038232"
     },
     {
       "company": "당근",
@@ -1076,7 +1088,7 @@
     {
       "company": "당근",
       "companyId": "daangn",
-      "title": "Software Engineer, Backend - 로컬 잡스 (레슨/과외 팀)",
+      "title": "Software Engineer, Backend - 로컬 잡스 (레슨/과외)",
       "department": "",
       "location": "SEOUL",
       "deadline": "",
@@ -1139,7 +1151,7 @@
     {
       "company": "당근",
       "companyId": "daangn",
-      "title": "Software Engineer, Frontend - 로컬 잡스 (레슨/과외 팀)",
+      "title": "Software Engineer, Frontend - 로컬 잡스 (레슨/과외)",
       "department": "",
       "location": "SEOUL",
       "deadline": "",
@@ -1184,11 +1196,40 @@
     {
       "company": "당근",
       "companyId": "daangn",
+      "title": "Software Engineer, Machine Learning (인턴) - ML 인프라",
+      "department": "",
+      "location": "SEOUL",
+      "deadline": "",
+      "url": "https://about.daangn.com?gh_jid=8228207003"
+    },
+    {
+      "company": "당근",
+      "companyId": "daangn",
       "title": "Test Automation Engineer",
       "department": "",
       "location": "SEOUL",
       "deadline": "",
       "url": "https://about.daangn.com?gh_jid=6285317003"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[HMG AI 팩토리] 정보보호 및 IT 보안 관리",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://career.hyundai-autoever.com/ko/o/245500"
+    },
+    {
+      "company": "현대오토에버",
+      "companyId": "autoever",
+      "title": "[HMG AI 팩토리] GPUaaS 운영 관리",
+      "department": "Core Tech(AI/DATA/Cloud/보안)",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://career.hyundai-autoever.com/ko/o/245498"
     },
     {
       "company": "현대오토에버",

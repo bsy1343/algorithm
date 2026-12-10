@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T15:07:04.228Z",
-  "totalCount": 144,
+  "fetchedAt": "2026-12-10T15:05:26.927Z",
+  "totalCount": 146,
   "companies": [
     "당근",
     "현대오토에버",
@@ -647,6 +647,18 @@
     {
       "company": "네이버",
       "companyId": "naver",
+      "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.10 ~ 2026.12.30",
+      "department": "",
+      "location": "",
+      "deadline": "2026-12-30",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.10 ~ 2026.12.30",
+      "_employmentType": ""
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
       "title": "[NAVER] N배송 주문/배송 플랫폼 기획 (리더급) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.23 ~ 2026.12.31",
       "department": "",
       "location": "",
@@ -1146,6 +1158,15 @@
       "location": "SEOUL",
       "deadline": "",
       "url": "https://about.daangn.com?gh_jid=7774455003"
+    },
+    {
+      "company": "당근",
+      "companyId": "daangn",
+      "title": "Software Engineer, Frontend (인턴) - 중고차",
+      "department": "",
+      "location": "SEOUL",
+      "deadline": "",
+      "url": "https://about.daangn.com?gh_jid=6338693003"
     },
     {
       "company": "당근",

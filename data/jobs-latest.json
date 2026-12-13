@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T15:04:45.064Z",
-  "totalCount": 149,
+  "fetchedAt": "2026-12-13T15:05:29.002Z",
+  "totalCount": 146,
   "companies": [
     "당근",
     "현대오토에버",
@@ -29,54 +29,6 @@
       "deadline": "2026-10-29",
       "deadlineTime": "18:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20250619029686"
-    },
-    {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력) 모집 부서 Tech 모집 분야 AI/ML 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.26 ~ 2026.12.13",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-13",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력) 모집 부서 Tech 모집 분야 AI/ML 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.26 ~ 2026.12.13",
-      "_employmentType": ""
-    },
-    {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[네이버웹툰] IT Ops Engineer (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.26 ~ 2026.12.13",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-13",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[네이버웹툰] IT Ops Engineer (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.26 ~ 2026.12.13",
-      "_employmentType": ""
-    },
-    {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[네이버웹툰] FR Platform Growth Manager (경력) 모집 부서 Service & Business 모집 분야 Business Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.18 ~ 2026.12.13",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-13",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[네이버웹툰] FR Platform Growth Manager (경력) 모집 부서 Service & Business 모집 분야 Business Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.18 ~ 2026.12.13",
-      "_employmentType": ""
-    },
-    {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[네이버웹툰] AI Engineer (체험형 인턴) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 신입 근로 조건 인턴 모집 기간 2026.11.20 ~ 2026.12.13",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-13",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[네이버웹툰] AI Engineer (체험형 인턴) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 신입 근로 조건 인턴 모집 기간 2026.11.20 ~ 2026.12.13",
-      "_employmentType": ""
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -217,22 +169,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[티빙] 개인정보보호 담당 경력채용",
-      "department": "TVING / 정보보안",
-      "location": "서울",
-      "deadline": "2026-12-20",
-      "deadlineTime": "23:00",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125041139"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
       "department": "TVING / 정보보안",
       "location": "서울",
       "deadline": "2026-12-20",
       "deadlineTime": "23:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[티빙] 개인정보보호 담당 경력채용",
+      "department": "TVING / 정보보안",
+      "location": "서울",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:00",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125041139"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -257,25 +209,25 @@
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "Digital Twin 개발 전문가 영입 SK주식회사(AX) Tech R&D/Software Engineering",
+      "title": "Digital Twin 개발 전문가 영입 D-7 SK주식회사(AX) Tech R&D/Software Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262429",
-      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) SK주식회사(AX) Tech R&D/Software Engineering",
+      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-7 SK주식회사(AX) Tech R&D/Software Engineering",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "보안 아키텍트 영입 SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "title": "보안 아키텍트 영입 D-7 SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262430",
-      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-7 SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "_employmentType": "정규"
     },
     {
@@ -771,22 +723,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] SAP 모듈 컨설턴트",
-      "department": "CJ올리브네트웍스 / SAP 컨설턴트",
-      "location": "서울",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[경력] SAP PP 운영/개발",
       "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
       "location": "서울",
       "deadline": "2026-12-31",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20231030020572"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] SAP 모듈 컨설턴트",
+      "department": "CJ올리브네트웍스 / SAP 컨설턴트",
+      "location": "서울",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
     },
     {
       "company": "SK AX",
@@ -1017,16 +969,6 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] SQL Server DBA",
-      "department": "CJ올리브네트웍스 / DBA",
-      "location": "서울",
-      "deadline": "2027-01-05",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261113041109"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[경력] 클라우드 보안 엔지니어",
       "department": "CJ올리브네트웍스 / 퍼블릭클라우드 보안",
       "location": "서울",
@@ -1037,12 +979,12 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] 네트워크/OT 보안 엔지니어",
-      "department": "CJ올리브네트웍스 / 정보보호(보안)",
+      "title": "[경력] SQL Server DBA",
+      "department": "CJ올리브네트웍스 / DBA",
       "location": "서울",
       "deadline": "2027-01-05",
       "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261113041109"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -1053,6 +995,16 @@
       "deadline": "2027-01-05",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] 네트워크/OT 보안 엔지니어",
+      "department": "CJ올리브네트웍스 / 정보보호(보안)",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
     },
     {
       "company": "당근",
@@ -1334,6 +1286,18 @@
       "deadlineTime": "",
       "url": "https://toss.im/career/job-detail?job_id=8209047003&gh_src=e9efdcdf3us&utm_source=toss_feed&utm_medium=display&utm_campaign=2611_infra",
       "_raw": "채용 이벤트 토스뱅크 집중 채용 인프라 전직군 12.1(화) - 12.14(월)",
+      "_employmentType": ""
+    },
+    {
+      "company": "토스",
+      "companyId": "toss",
+      "title": "채용 이벤트 토스증권 적극 채용 제품 조직 데이터 엔지니어 12.14(월) - 12.31(목)",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://toss.im/career/job-detail?job_id=8232299003",
+      "_raw": "채용 이벤트 토스증권 적극 채용 제품 조직 데이터 엔지니어 12.14(월) - 12.31(목)",
       "_employmentType": ""
     },
     {

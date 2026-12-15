@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-14T15:04:38.418Z",
-  "totalCount": 140,
+  "fetchedAt": "2026-12-15T15:04:29.405Z",
+  "totalCount": 139,
   "companies": [
     "당근",
     "현대오토에버",
@@ -29,36 +29,6 @@
       "deadline": "2026-10-29",
       "deadlineTime": "18:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20250619029686"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] 호스트 위협 분석 및 보안 운영 전문가",
-      "department": "CJ올리브네트웍스 / 정보보호(보안)",
-      "location": "서울",
-      "deadline": "2026-12-14",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260716038340"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] 정보보호 컨설턴트",
-      "department": "CJ올리브네트웍스 / IT컨설팅",
-      "location": "서울",
-      "deadline": "2026-12-14",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260306037807"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] 개인정보보호 담당자",
-      "department": "CJ올리브네트웍스 / 정보보호(보안)",
-      "location": "서울",
-      "deadline": "2026-12-14",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260904040067"
     },
     {
       "company": "네이버",
@@ -99,22 +69,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[티빙] 개인정보보호 담당 경력채용",
-      "department": "TVING / 정보보안",
-      "location": "서울",
-      "deadline": "2026-12-20",
-      "deadlineTime": "23:00",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125041139"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
       "department": "TVING / 정보보안",
       "location": "서울",
       "deadline": "2026-12-20",
       "deadlineTime": "23:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[티빙] 개인정보보호 담당 경력채용",
+      "department": "TVING / 정보보안",
+      "location": "서울",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:00",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125041139"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -139,25 +109,25 @@
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "Digital Twin 개발 전문가 영입 D-6 SK주식회사(AX) Tech R&D/Software Engineering",
+      "title": "Digital Twin 개발 전문가 영입 D-5 SK주식회사(AX) Tech R&D/Software Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262429",
-      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-6 SK주식회사(AX) Tech R&D/Software Engineering",
+      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-5 SK주식회사(AX) Tech R&D/Software Engineering",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "보안 아키텍트 영입 D-6 SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "title": "보안 아키텍트 영입 D-5 SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262430",
-      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-6 SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-5 SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "_employmentType": "정규"
     },
     {
@@ -437,16 +407,6 @@
     {
       "company": "현대오토에버",
       "companyId": "autoever",
-      "title": "[Tech] IDC Architect - 데이터센터 설비 기획 및 운영 (전기/기계/소방/안전)",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/226439"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
       "title": "[SDx] IT PM - Robot Field Application Engineer",
       "department": "SDx(스마트제조)",
       "location": "",
@@ -653,22 +613,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] SAP PP 운영/개발",
-      "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
-      "location": "서울",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20231030020572"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[경력] SAP 모듈 컨설턴트",
       "department": "CJ올리브네트웍스 / SAP 컨설턴트",
       "location": "서울",
       "deadline": "2026-12-31",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] SAP PP 운영/개발",
+      "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
+      "location": "서울",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20231030020572"
     },
     {
       "company": "SK AX",
@@ -887,6 +847,26 @@
       "_employmentType": "정규"
     },
     {
+      "company": "LG U+",
+      "companyId": "lguplus",
+      "title": "[Enterprise부문] AIDC 전기엔지니어 경력채용",
+      "department": "[정보보안센터] 정보보안 컨설팅 및 제안 담당",
+      "location": "경력",
+      "deadline": "2027-01-04",
+      "deadlineTime": "23:00",
+      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
+    },
+    {
+      "company": "LG U+",
+      "companyId": "lguplus",
+      "title": "[Enterprise부문] AIDC 기계엔지니어 경력채용",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-04",
+      "deadlineTime": "23:00",
+      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
+    },
+    {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
       "title": "[경력] 레드팀 보안엔지니어",
@@ -895,16 +875,6 @@
       "deadline": "2027-01-04",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261201041145"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] Technical Architect",
-      "department": "CJ올리브네트웍스 / 프로젝트 TA",
-      "location": "서울",
-      "deadline": "2027-01-05",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -919,6 +889,16 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
+      "title": "[경력] 네트워크/OT 보안 엔지니어",
+      "department": "CJ올리브네트웍스 / 정보보호(보안)",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
       "title": "[경력] SQL Server DBA",
       "department": "CJ올리브네트웍스 / DBA",
       "location": "서울",
@@ -929,12 +909,24 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] 네트워크/OT 보안 엔지니어",
-      "department": "CJ올리브네트웍스 / 정보보호(보안)",
+      "title": "[경력] Technical Architect",
+      "department": "CJ올리브네트웍스 / 프로젝트 TA",
       "location": "서울",
       "deadline": "2027-01-05",
       "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "제조 생산계획, 스케줄링, 생산 시뮬레이션 전문가 영입 SK주식회사(AX) Tech R&D/Software Engineering",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-28",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262563",
+      "_raw": "제조 생산계획, 스케줄링, 생산 시뮬레이션 전문가 영입 2026년 11월 24일(화) ~ 2027년 01월 28일(목) SK주식회사(AX) Tech R&D/Software Engineering",
+      "_employmentType": "정규"
     },
     {
       "company": "당근",

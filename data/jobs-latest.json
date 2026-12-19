@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T15:04:33.818Z",
+  "fetchedAt": "2026-12-19T15:04:30.686Z",
   "totalCount": 146,
   "companies": [
     "당근",
@@ -95,49 +95,49 @@
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "Digital Twin 개발 전문가 영입 D-2 SK주식회사(AX) Tech R&D/Software Engineering",
+      "title": "Digital Twin 개발 전문가 영입 D-1 SK주식회사(AX) Tech R&D/Software Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262429",
-      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-2 SK주식회사(AX) Tech R&D/Software Engineering",
+      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-1 SK주식회사(AX) Tech R&D/Software Engineering",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "보안 아키텍트 영입 D-2 SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "title": "보안 아키텍트 영입 D-1 SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262430",
-      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-2 SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-1 SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 D-6 SK주식회사(AX) Tech R&D/Data Engineering",
+      "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 D-5 SK주식회사(AX) Tech R&D/Data Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-25",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262415",
-      "_raw": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-6 SK주식회사(AX) Tech R&D/Data Engineering",
+      "_raw": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-5 SK주식회사(AX) Tech R&D/Data Engineering",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 D-6 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
+      "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 D-5 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
       "department": "",
       "location": "",
       "deadline": "2026-12-25",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262417",
-      "_raw": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-6 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
+      "_raw": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-5 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
       "_employmentType": "정규"
     },
     {
@@ -827,6 +827,16 @@
     {
       "company": "LG U+",
       "companyId": "lguplus",
+      "title": "[CTO] DevOps(클라우드컴퓨팅) 경력채용",
+      "department": "",
+      "location": "경력",
+      "deadline": "2027-01-06",
+      "deadlineTime": "23:00",
+      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
+    },
+    {
+      "company": "LG U+",
+      "companyId": "lguplus",
       "title": "[CTO] 클라우드 자동화 엔지니어 경력채용",
       "department": "",
       "location": "",
@@ -848,16 +858,6 @@
       "company": "LG U+",
       "companyId": "lguplus",
       "title": "[정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용",
-      "department": "",
-      "location": "",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] DevOps(클라우드컴퓨팅) 경력채용",
       "department": "",
       "location": "",
       "deadline": "2027-01-06",

@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T15:04:30.686Z",
-  "totalCount": 146,
+  "fetchedAt": "2026-12-20T15:05:45.337Z",
+  "totalCount": 137,
   "companies": [
     "당근",
     "현대오토에버",
@@ -41,16 +41,14 @@
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260226037775"
     },
     {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[NAVER CLOUD] Recruiting Coordinator (계약) 모집 부서 Corporate 모집 분야 채용운영 모집 경력 무관 근로 조건 계약 모집 기간 2026.12.07 ~ 2026.12.20",
-      "department": "",
-      "location": "",
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
+      "department": "TVING / 정보보안",
+      "location": "서울",
       "deadline": "2026-12-20",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[NAVER CLOUD] Recruiting Coordinator (계약) 모집 부서 Corporate 모집 분야 채용운영 모집 경력 무관 근로 조건 계약 모집 기간 2026.12.07 ~ 2026.12.20",
-      "_employmentType": ""
+      "deadlineTime": "23:00",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -61,16 +59,6 @@
       "deadline": "2026-12-20",
       "deadlineTime": "23:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125041139"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[티빙] 보안정책 및 Compliance담당 경력채용",
-      "department": "TVING / 정보보안",
-      "location": "서울",
-      "deadline": "2026-12-20",
-      "deadlineTime": "23:00",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261125040652"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -95,49 +83,49 @@
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "Digital Twin 개발 전문가 영입 D-1 SK주식회사(AX) Tech R&D/Software Engineering",
+      "title": "Digital Twin 개발 전문가 영입 D-DAY SK주식회사(AX) Tech R&D/Software Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262429",
-      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-1 SK주식회사(AX) Tech R&D/Software Engineering",
+      "_raw": "Digital Twin 개발 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-DAY SK주식회사(AX) Tech R&D/Software Engineering",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "보안 아키텍트 영입 D-1 SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "title": "보안 아키텍트 영입 D-DAY SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "department": "",
       "location": "",
       "deadline": "2026-12-21",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262430",
-      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-1 SK주식회사(AX) 정보보안/정보보안 컨설팅",
+      "_raw": "보안 아키텍트 영입 2026년 11월 04일(수) ~ 2026년 12월 21일(월) D-DAY SK주식회사(AX) 정보보안/정보보안 컨설팅",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 D-5 SK주식회사(AX) Tech R&D/Data Engineering",
+      "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 D-4 SK주식회사(AX) Tech R&D/Data Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-25",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262415",
-      "_raw": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-5 SK주식회사(AX) Tech R&D/Data Engineering",
+      "_raw": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-4 SK주식회사(AX) Tech R&D/Data Engineering",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 D-5 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
+      "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 D-4 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
       "department": "",
       "location": "",
       "deadline": "2026-12-25",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262417",
-      "_raw": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-5 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
+      "_raw": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입 2026년 11월 04일(수) ~ 2026년 12월 25일(금) D-4 SK주식회사(AX) Tech R&D/Backend 개발,Frontend 개발",
       "_employmentType": "정규"
     },
     {
@@ -757,16 +745,6 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] 네트워크/OT 보안 엔지니어",
-      "department": "CJ올리브네트웍스 / 정보보호(보안)",
-      "location": "서울",
-      "deadline": "2027-01-05",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[경력] SQL Server DBA",
       "department": "CJ올리브네트웍스 / DBA",
       "location": "서울",
@@ -777,92 +755,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
+      "title": "[경력] 네트워크/OT 보안 엔지니어",
+      "department": "CJ올리브네트웍스 / 정보보호(보안)",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
       "title": "[경력] Technical Architect",
       "department": "CJ올리브네트웍스 / 프로젝트 TA",
       "location": "서울",
       "deadline": "2027-01-05",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] SRE 경력채용",
-      "department": "",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] 클라우드 인프라 엔지니어 경력채용",
-      "department": "",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[Enterprise부문] AIDC 전기엔지니어 경력채용",
-      "department": "",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] Application Architect 경력채용",
-      "department": "",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] DevOps(클라우드컴퓨팅) 경력채용",
-      "department": "",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] 클라우드 자동화 엔지니어 경력채용",
-      "department": "",
-      "location": "",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[Enterprise부문] AIDC 기계엔지니어 경력채용",
-      "department": "",
-      "location": "",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용",
-      "department": "",
-      "location": "",
-      "deadline": "2027-01-06",
-      "deadlineTime": "23:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",

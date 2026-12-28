@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T15:06:51.604Z",
-  "totalCount": 104,
+  "fetchedAt": "2026-12-28T15:04:17.084Z",
+  "totalCount": 112,
   "companies": [
     "당근",
     "현대오토에버",
@@ -18,40 +18,7 @@
     "티맵모빌리티",
     "한화시스템"
   ],
-  "errors": [
-    {
-      "company": "카카오",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://careers.kakao.com/jobs?part=TECHNOLOGY&keyword=&employeeType=&page=1\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "company": "네이버",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "company": "현대자동차",
-      "error": "page.reload: Timeout 30000ms exceeded.\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n    - navigated to \"https://talent.hyundai.com/apply/applyList.hc?nfGubnC=ac85892205b92e8cecdc87185a3fbf039f04b2a7751ccf0e8a1f547d53b9945a&tagArray=&sortDataTagArray=&areaDataTagArray=&fieldDataTagArray=&occupDataTagArray=211&intnsvYn=\"\n"
-    },
-    {
-      "company": "기아",
-      "error": "page.reload: Timeout 30000ms exceeded.\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n    - navigated to \"https://career.kia.com/apply/applyList.kc?nfGubnC=37268bb0020007468bbc5a78ee13a6539b0a0a79bbfcdd7ad08406e8d43cd55f&searchText=&linkInfo=\"\n"
-    },
-    {
-      "company": "SKT",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.skcareers.com/Recruit?corpCode=10005\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "company": "SK AX",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.skcareers.com/Recruit?corpCode=10018\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "company": "SK하이닉스",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.skcareers.com/Recruit?corpCode=10004\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "company": "티맵모빌리티",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.skcareers.com/Recruit/Index?searchText=%ED%8B%B0%EB%A7%B5%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0\", waiting until \"domcontentloaded\"\n"
-    }
-  ],
+  "errors": [],
   "jobs": [
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -74,354 +41,28 @@
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260226037775"
     },
     {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Backend Developer - hmg-Event 플랫폼 DevOps 엔지니어",
-      "department": "Enterprise IT",
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "반도체 Cloud/AI Platform 개발/운영 전문가 영입 D-DAY SK주식회사(AX) IT/Platform/Solution",
+      "department": "",
       "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/249523"
+      "deadline": "2026-12-29",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262526",
+      "_raw": "반도체 Cloud/AI Platform 개발/운영 전문가 영입 2026년 11월 16일(월) ~ 2026년 12월 29일(화) D-DAY SK주식회사(AX) IT/Platform/Solution",
+      "_employmentType": "정규"
     },
     {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Backend Developer -  그룹웨어(오토웨이) 포탈 개발/운영",
-      "department": "Enterprise IT",
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.10 ~ 2026.12.30",
+      "department": "",
       "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/247840"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Security Strategy - 클라우드 보안체계 구축 및 고도화",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/247832"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Backend Developer - 그룹웨어(오토웨이) 포탈 아키텍처 설계 및 개발/운영",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/247830"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDx] Business Developer - Robot SI",
-      "department": "SDx(스마트제조)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/247340"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Service Security Engineer - 글로벌 보안 취약점 진단 관리",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/247148"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Security Strategy - 글로벌 보안 체계 고도화",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/247146"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Solution Architect - 글로벌 Microsoft 365 운영 및 멀티테넌트 관리",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/246229"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Security Strategy - 글로벌 개인정보보호 담당",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/246190"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDV] Embedded SW Platform Developer - 클래식 오토사 툴 개발 (mobilgene C Studio/RTE Generator)",
-      "department": "SDV(차량전장SW)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/245062"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Infra Security Engineer - 퍼블릭클라우드 보안 Technical Architect",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/245051"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Solution Architect - AI플랫폼 연구개발 아키텍트",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/243073"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Database Administrator - DBMS 운영/관리 DBA ",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/241829"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Security Engineer - 클라우드 보안성 검토 및 관리",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/240485"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Solution Architect - 그룹웨어 시스템 운영 및 개발 (금융)",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/239563"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDV] Embedded SW Platform Developer - 진단/Crypto 모듈 개발",
-      "department": "SDV(차량전장SW)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/238649"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDV] Embedded SW Platform Developer - Classic Autosar 통신 스택 개발",
-      "department": "SDV(차량전장SW)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/238644"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDV] Embedded SW Platform Developer - OS/Mode 모듈 개발 및 플랫폼 개발",
-      "department": "SDV(차량전장SW)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/238637"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] IT PM - 서비스 Robot PM 및 필드/HW/SW 엔지니어",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/238037"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (FI)",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/238027"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Infra Security Engineer - 정보보안 솔루션 구축 및 운영 (금융)",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/237978"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] RX 기술 리더(팀장)",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/233221"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Solution Architect - ERP 컨설팅(Canias 경험 무관 / ERP 경력자 채용)",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/232234"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] AI Engineer - Physical AI Engineer",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/229348"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDx] Data Engineer - Robot Data Engineer",
-      "department": "SDx(스마트제조)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/229073"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDx] IT PM - Robot Field Application Engineer",
-      "department": "SDx(스마트제조)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/225007"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDx] Service Engineer - 스마트팩토리 시스템(스마트태그) 개발 및 운영",
-      "department": "SDx(스마트제조)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/221287"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDx] Backend Developer - Robot/Smart Factory",
-      "department": "SDx(스마트제조)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/220755"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[SDx] Platform Developer - Robot",
-      "department": "SDx(스마트제조)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/220742"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] Service Security Engineer - DAST 솔루션 운영 및 피싱 모의해킹 플랫폼 운영",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/215441"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Solution Architect - SAP ERP 운영 (SuccessFactors)",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/213899"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
-      "department": "Enterprise IT",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/213503"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] AI Engineer - AI Researcher",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/210274"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] AI Engineer - AI Agent 엔지니어",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/210269"
-    },
-    {
-      "company": "현대오토에버",
-      "companyId": "autoever",
-      "title": "[Tech] AI Engineer - LLM 엔지니어",
-      "department": "Core Tech(AI/DATA/Cloud/보안)",
-      "location": "",
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59",
-      "url": "https://career.hyundai-autoever.com/ko/o/210263"
+      "deadline": "2026-12-30",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.10 ~ 2026.12.30",
+      "_employmentType": ""
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -456,22 +97,22 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] 물류 설비 엔지니어",
-      "department": "CJ올리브네트웍스 / 물류센터 설계 및 엔지니어링",
-      "location": "서울",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260205036807"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
       "title": "[경력] CJ제일제당 해외 SAP SD 운영/개발",
       "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
       "location": "서울",
       "deadline": "2026-12-31",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260323038037"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] 물류 설비 엔지니어",
+      "department": "CJ올리브네트웍스 / 물류센터 설계 및 엔지니어링",
+      "location": "서울",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260205036807"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -496,6 +137,16 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
+      "title": "[경력] SAP 모듈 컨설턴트",
+      "department": "CJ올리브네트웍스 / SAP 컨설턴트",
+      "location": "서울",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
       "title": "[경력] SAP PP 운영/개발",
       "department": "CJ올리브네트웍스 / 시스템 개발/운영(SAP)",
       "location": "서울",
@@ -504,14 +155,112 @@
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20231030020572"
     },
     {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] SAP 모듈 컨설턴트",
-      "department": "CJ올리브네트웍스 / SAP 컨설턴트",
-      "location": "서울",
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 (네트워크/시스템/DB) D-2 SK주식회사(AX) Infra/Infra 설계/구축,Infra 운용/관리/최적화",
+      "department": "",
+      "location": "",
       "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20240729026055"
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262344",
+      "_raw": "SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 (네트워크/시스템/DB) 2026년 10월 26일(월) ~ 2026년 12월 31일(목) D-2 SK주식회사(AX) Infra/Infra 설계/구축,Infra 운용/관리/최적화",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "SK하이닉스 Cloud 구축 및 운영 전문가 영입 D-2 SK주식회사(AX) Infra/Infra 운용/관리/최적화,Infra 설계/구축",
+      "department": "",
+      "location": "",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262346",
+      "_raw": "SK하이닉스 Cloud 구축 및 운영 전문가 영입 2026년 10월 26일(월) ~ 2026년 12월 31일(목) D-2 SK주식회사(AX) Infra/Infra 운용/관리/최적화,Infra 설계/구축",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "반도체 Utility AX 시스템 전문가 영입 D-2 SK주식회사(AX) Tech R&D/Software Engineering",
+      "department": "",
+      "location": "",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262455",
+      "_raw": "반도체 Utility AX 시스템 전문가 영입 2026년 11월 10일(화) ~ 2026년 12월 31일(목) D-2 SK주식회사(AX) Tech R&D/Software Engineering",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "제조 AI · Data 분야 AI Studio(AI/ML DevOps 플랫폼) 개발/운영 PL 영입 D-2 SK주식회사(AX) Tech R&D/Data Engineering",
+      "department": "",
+      "location": "",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262457",
+      "_raw": "제조 AI · Data 분야 AI Studio(AI/ML DevOps 플랫폼) 개발/운영 PL 영입 2026년 11월 10일(화) ~ 2026년 12월 31일(목) D-2 SK주식회사(AX) Tech R&D/Data Engineering",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[네이버랩스] Frontend Engineer (3D Graphics, 인턴십) 모집 부서 Tech 모집 분야 Frontend 모집 경력 신입 근로 조건 인턴 모집 기간 2026.12.18 ~ 2027.01.03",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[네이버랩스] Frontend Engineer (3D Graphics, 인턴십) 모집 부서 Tech 모집 분야 Frontend 모집 경력 신입 근로 조건 인턴 모집 기간 2026.12.18 ~ 2027.01.03",
+      "_employmentType": ""
+    },
+    {
+      "company": "SKT",
+      "companyId": "skt",
+      "title": "이동통신 코어망 장비 개발 및 검증 전문가 D-5 SK텔레콤 Infra/Core Infra",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262629",
+      "_raw": "이동통신 코어망 장비 개발 및 검증 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-5 SK텔레콤 Infra/Core Infra",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SKT",
+      "companyId": "skt",
+      "title": "유선 광통신 네트워크 설계 전문가 D-5 SK텔레콤 Infra/Infra 기술연구/개발",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262633",
+      "_raw": "유선 광통신 네트워크 설계 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-5 SK텔레콤 Infra/Infra 기술연구/개발",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SKT",
+      "companyId": "skt",
+      "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가 D-5 SK텔레콤 Tech R&D/Backend 개발",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262634",
+      "_raw": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-5 SK텔레콤 Tech R&D/Backend 개발",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SKT",
+      "companyId": "skt",
+      "title": "통신망 보안 진단 및 취약점 분석/대응 전문가 D-5 SK텔레콤 Infra/E2E Infra",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262645",
+      "_raw": "통신망 보안 진단 및 취약점 분석/대응 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-5 SK텔레콤 Infra/E2E Infra",
+      "_employmentType": "정규"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -544,24 +293,16 @@
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261201041145"
     },
     {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] 클라우드 보안 엔지니어",
-      "department": "CJ올리브네트웍스 / 퍼블릭클라우드 보안",
-      "location": "서울",
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER] 모션캡처 엔지니어 (경력) 모집 부서 Tech 모집 분야 공통 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.23 ~ 2027.01.05",
+      "department": "",
+      "location": "",
       "deadline": "2027-01-05",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260605038232"
-    },
-    {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[경력] Technical Architect",
-      "department": "CJ올리브네트웍스 / 프로젝트 TA",
-      "location": "서울",
-      "deadline": "2027-01-05",
-      "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER] 모션캡처 엔지니어 (경력) 모집 부서 Tech 모집 분야 공통 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.23 ~ 2027.01.05",
+      "_employmentType": ""
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -576,12 +317,68 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
+      "title": "[경력] 클라우드 보안 엔지니어",
+      "department": "CJ올리브네트웍스 / 퍼블릭클라우드 보안",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260605038232"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
       "title": "[경력] 네트워크/OT 보안 엔지니어",
       "department": "CJ올리브네트웍스 / 정보보호(보안)",
       "location": "서울",
       "deadline": "2027-01-05",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[경력] Technical Architect",
+      "department": "CJ올리브네트웍스 / 프로젝트 TA",
+      "location": "서울",
+      "deadline": "2027-01-05",
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER CLOUD] 보안 사업 개발 및 전략 리드 (경력) 모집 부서 Service & Business 모집 분야 Business Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.21 ~ 2027.01.06",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-06",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] 보안 사업 개발 및 전략 리드 (경력) 모집 부서 Service & Business 모집 분야 Business Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.21 ~ 2027.01.06",
+      "_employmentType": ""
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER CLOUD] AI for Security 서비스 기획 · PM (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.21 ~ 2027.01.06",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-06",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] AI for Security 서비스 기획 · PM (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.21 ~ 2027.01.06",
+      "_employmentType": ""
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER CLOUD] AI Factory 플랫폼 보안 상품 기획 PM (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.21 ~ 2027.01.06",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-06",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] AI Factory 플랫폼 보안 상품 기획 PM (경력) 모집 부서 Tech 모집 분야 Security 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.21 ~ 2027.01.06",
+      "_employmentType": ""
     },
     {
       "company": "LG U+",
@@ -674,14 +471,28 @@
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261218041184"
     },
     {
-      "company": "CJ (올리브영/올네/대한통운)",
-      "companyId": "cj",
-      "title": "[티빙] 클라우드 보안(Cloud Security) 경력채용",
-      "department": "TVING / IT정보보안",
-      "location": "서울",
-      "deadline": "2027-01-17",
-      "deadlineTime": "23:00",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261118040639"
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER CLOUD] 인프라 전략기획 및 PMO (경력) 모집 부서 Corporate 모집 분야 Corporate Strategy 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.24 ~ 2027.01.13",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-13",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] 인프라 전략기획 및 PMO (경력) 모집 부서 Corporate 모집 분야 Corporate Strategy 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.24 ~ 2027.01.13",
+      "_employmentType": ""
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER CLOUD] AI Factory 전문 인재 채용 (경력) 모집 부서 Tech 모집 분야 공통 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.24 ~ 2027.01.13",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-13",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] AI Factory 전문 인재 채용 (경력) 모집 부서 Tech 모집 분야 공통 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.24 ~ 2027.01.13",
+      "_employmentType": ""
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -696,12 +507,178 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
+      "title": "[티빙] 클라우드 보안(Cloud Security) 경력채용",
+      "department": "TVING / IT정보보안",
+      "location": "서울",
+      "deadline": "2027-01-17",
+      "deadlineTime": "23:00",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261118040639"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
       "title": "[경력] 취약점 진단 및 모의해킹",
       "department": "CJ올리브네트웍스 / 모의해킹",
       "location": "서울",
       "deadline": "2027-01-18",
       "deadlineTime": "23:59",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260914039586"
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER CLOUD] LINE WORKS AI Infrastructure Operations Engineer (경력) 모집 부서 Tech 모집 분야 Data Center Engineering 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.23 ~ 2027.01.27",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-27",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER CLOUD] LINE WORKS AI Infrastructure Operations Engineer (경력) 모집 부서 Tech 모집 분야 Data Center Engineering 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.23 ~ 2027.01.27",
+      "_employmentType": ""
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "제조 생산계획, 스케줄링, 생산 시뮬레이션 전문가 영입 SK주식회사(AX) Tech R&D/Software Engineering",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-28",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262563",
+      "_raw": "제조 생산계획, 스케줄링, 생산 시뮬레이션 전문가 영입 2026년 11월 24일(화) ~ 2027년 01월 28일(목) SK주식회사(AX) Tech R&D/Software Engineering",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "제조AI 장비/품질 자동화 시스템 전문가 영입 SK주식회사(AX) Tech R&D/Software Engineering",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-28",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262568",
+      "_raw": "제조AI 장비/품질 자동화 시스템 전문가 영입 2026년 11월 24일(화) ~ 2027년 01월 28일(목) SK주식회사(AX) Tech R&D/Software Engineering",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "제조 P&T AI, MES 전문가 영입 SK주식회사(AX) IT/구축/운영/최적화",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-28",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262570",
+      "_raw": "제조 P&T AI, MES 전문가 영입 2026년 11월 25일(수) ~ 2027년 01월 28일(목) SK주식회사(AX) IT/구축/운영/최적화",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "SK AX",
+      "companyId": "skax",
+      "title": "제조 AX 플랫폼 개발 및 구축 전문가 영입 SK주식회사(AX) Tech R&D/Software Engineering",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-28",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262579",
+      "_raw": "제조 AX 플랫폼 개발 및 구축 전문가 영입 2026년 12월 02일(수) ~ 2027년 01월 28일(목) SK주식회사(AX) Tech R&D/Software Engineering",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "네이버",
+      "companyId": "naver",
+      "title": "[NAVER] N배송 주문/배송 플랫폼 기획 (리더급) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.23 ~ 2027.01.31",
+      "department": "",
+      "location": "",
+      "deadline": "2027-01-31",
+      "deadlineTime": "",
+      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
+      "_raw": "[NAVER] N배송 주문/배송 플랫폼 기획 (리더급) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.11.23 ~ 2027.01.31",
+      "_employmentType": ""
+    },
+    {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "API/SDK 상품운영 및 기술지원 담당자 티맵모빌리티 IT/IT 운영",
+      "department": "",
+      "location": "",
+      "deadline": "2027-06-30",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R261531",
+      "_raw": "API/SDK 상품운영 및 기술지원 담당자 2026년 07월 09일(목) ~ 2027년 06월 30일(수) 티맵모빌리티 IT/IT 운영",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "LLMOps Engineer 티맵모빌리티 Tech R&D/ML/DL 개발",
+      "department": "",
+      "location": "",
+      "deadline": "2027-06-30",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262015",
+      "_raw": "LLMOps Engineer 2026년 09월 17일(목) ~ 2027년 06월 30일(수) 티맵모빌리티 Tech R&D/ML/DL 개발",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "AI Agent Engineer 티맵모빌리티 Tech R&D/Software",
+      "department": "",
+      "location": "",
+      "deadline": "2027-06-30",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262196",
+      "_raw": "AI Agent Engineer 2026년 10월 12일(월) ~ 2027년 06월 30일(수) 티맵모빌리티 Tech R&D/Software",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "Navigation SDK Engineer 티맵모빌리티 Tech R&D/Client 개발",
+      "department": "",
+      "location": "",
+      "deadline": "2027-06-30",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262270",
+      "_raw": "Navigation SDK Engineer 2026년 10월 19일(월) ~ 2027년 06월 30일(수) 티맵모빌리티 Tech R&D/Client 개발",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "Backend Engineer – 모빌리티 서비스 티맵모빌리티 Tech R&D/Backend 개발",
+      "department": "",
+      "location": "",
+      "deadline": "2027-06-30",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262310",
+      "_raw": "Backend Engineer – 모빌리티 서비스 2026년 10월 22일(목) ~ 2027년 06월 30일(수) 티맵모빌리티 Tech R&D/Backend 개발",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "Data Platform Engineer 티맵모빌리티 Tech R&D/Data Engineering",
+      "department": "",
+      "location": "",
+      "deadline": "2027-06-30",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262339",
+      "_raw": "Data Platform Engineer 2026년 10월 26일(월) ~ 2027년 06월 30일(수) 티맵모빌리티 Tech R&D/Data Engineering",
+      "_employmentType": "정규"
+    },
+    {
+      "company": "티맵모빌리티",
+      "companyId": "tmap",
+      "title": "Backend Engineer - RP/교통 티맵모빌리티 Tech R&D/Backend 개발",
+      "department": "",
+      "location": "",
+      "deadline": "2027-06-30",
+      "deadlineTime": "",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262402",
+      "_raw": "Backend Engineer - RP/교통 2026년 11월 03일(화) ~ 2027년 06월 30일(수) 티맵모빌리티 Tech R&D/Backend 개발",
+      "_employmentType": "정규"
     },
     {
       "company": "당근",
@@ -859,7 +836,7 @@
     {
       "company": "당근",
       "companyId": "daangn",
-      "title": "Software Engineer, Machine Learning - ML 인프라",
+      "title": "Software Engineer, Machine Learning - AI 인프라",
       "department": "",
       "location": "SEOUL",
       "deadline": "",
@@ -955,6 +932,152 @@
       "url": "https://toss.im/career/job-detail?job_id=8232299003",
       "_raw": "채용 이벤트 토스증권 적극 채용 제품 조직 데이터 엔지니어 12.14(월) - 12.31(목)",
       "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "Multimodal LLM Research Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "Multimodal LLM Research Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "AI Research Engineer (Search & Agent) (경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "AI Research Engineer (Search & Agent) (경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "Data Analytics Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 #기타 회사정보 카카오 직원유형 정규직",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "Data Analytics Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 #기타 회사정보 카카오 직원유형 정규직",
+      "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "Foundation Model Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 인턴",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "Foundation Model Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 인턴",
+      "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "Multimodal LLM Application Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 인턴",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "Multimodal LLM Application Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 인턴",
+      "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "생성형 모델 Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "생성형 모델 Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "LLM Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14558?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "LLM Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "_employmentType": ""
+    },
+    {
+      "company": "카카오",
+      "companyId": "kakao",
+      "title": "LLM Research Engineer (Pre-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "department": "",
+      "location": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
+      "_raw": "LLM Research Engineer (Pre-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 #Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "_employmentType": ""
+    },
+    {
+      "company": "현대자동차",
+      "companyId": "hyundai",
+      "title": "[ICT] Backend Developer",
+      "department": "#경력",
+      "location": "#양재본사",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://talent.hyundai.com/apply/applyList.hc?occupDataTagArray=211"
+    },
+    {
+      "company": "현대자동차",
+      "companyId": "hyundai",
+      "title": "[AVP] 모빌리티 플랫폼 UX 기획",
+      "department": "#경력",
+      "location": "#서울",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://talent.hyundai.com/apply/applyList.hc?occupDataTagArray=211"
+    },
+    {
+      "company": "현대자동차",
+      "companyId": "hyundai",
+      "title": "[AVP] 모빌리티 플랫폼 Infra Engineer",
+      "department": "#경력",
+      "location": "#서울",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://talent.hyundai.com/apply/applyList.hc?occupDataTagArray=211"
+    },
+    {
+      "company": "현대자동차",
+      "companyId": "hyundai",
+      "title": "[AVP] 모빌리티 서비스 Frontend Engineer",
+      "department": "#경력",
+      "location": "#서울",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://talent.hyundai.com/apply/applyList.hc?occupDataTagArray=211"
+    },
+    {
+      "company": "현대자동차",
+      "companyId": "hyundai",
+      "title": "[AVP] 모빌리티 서비스 Data Engineer",
+      "department": "#경력",
+      "location": "#서울",
+      "deadline": "",
+      "deadlineTime": "",
+      "url": "https://talent.hyundai.com/apply/applyList.hc?occupDataTagArray=211"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",

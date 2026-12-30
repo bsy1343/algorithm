@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T15:04:17.302Z",
-  "totalCount": 115,
+  "fetchedAt": "2026-12-30T15:05:26.740Z",
+  "totalCount": 107,
   "companies": [
     "당근",
     "현대오토에버",
@@ -41,18 +41,6 @@
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260226037775"
     },
     {
-      "company": "네이버",
-      "companyId": "naver",
-      "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.10 ~ 2026.12.30",
-      "department": "",
-      "location": "",
-      "deadline": "2026-12-30",
-      "deadlineTime": "",
-      "url": "https://recruit.navercorp.com/rcrt/list.do?annoId=&sw=&subJobCdData=1010001%2C1010002%2C1010003%2C1010005%2C1010008%2C1010020&sysCompanyCdData=&jobCdData=1010#n",
-      "_raw": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력) 모집 부서 Service & Business 모집 분야 Product Development 모집 경력 경력 근로 조건 정규 모집 기간 2026.12.10 ~ 2026.12.30",
-      "_employmentType": ""
-    },
-    {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
       "title": "[경력] WCS 시스템 운영 및 구축",
@@ -65,49 +53,49 @@
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 (네트워크/시스템/DB) D-1 SK주식회사(AX) Infra/Infra 설계/구축,Infra 운용/관리/최적화",
+      "title": "SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 (네트워크/시스템/DB) D-DAY SK주식회사(AX) Infra/Infra 설계/구축,Infra 운용/관리/최적화",
       "department": "",
       "location": "",
       "deadline": "2026-12-31",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262344",
-      "_raw": "SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 (네트워크/시스템/DB) 2026년 10월 26일(월) ~ 2026년 12월 31일(목) D-1 SK주식회사(AX) Infra/Infra 설계/구축,Infra 운용/관리/최적화",
+      "_raw": "SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 (네트워크/시스템/DB) 2026년 10월 26일(월) ~ 2026년 12월 31일(목) D-DAY SK주식회사(AX) Infra/Infra 설계/구축,Infra 운용/관리/최적화",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "SK하이닉스 Cloud 구축 및 운영 전문가 영입 D-1 SK주식회사(AX) Infra/Infra 운용/관리/최적화,Infra 설계/구축",
+      "title": "SK하이닉스 Cloud 구축 및 운영 전문가 영입 D-DAY SK주식회사(AX) Infra/Infra 운용/관리/최적화,Infra 설계/구축",
       "department": "",
       "location": "",
       "deadline": "2026-12-31",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262346",
-      "_raw": "SK하이닉스 Cloud 구축 및 운영 전문가 영입 2026년 10월 26일(월) ~ 2026년 12월 31일(목) D-1 SK주식회사(AX) Infra/Infra 운용/관리/최적화,Infra 설계/구축",
+      "_raw": "SK하이닉스 Cloud 구축 및 운영 전문가 영입 2026년 10월 26일(월) ~ 2026년 12월 31일(목) D-DAY SK주식회사(AX) Infra/Infra 운용/관리/최적화,Infra 설계/구축",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "반도체 Utility AX 시스템 전문가 영입 D-1 SK주식회사(AX) Tech R&D/Software Engineering",
+      "title": "반도체 Utility AX 시스템 전문가 영입 D-DAY SK주식회사(AX) Tech R&D/Software Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-31",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262455",
-      "_raw": "반도체 Utility AX 시스템 전문가 영입 2026년 11월 10일(화) ~ 2026년 12월 31일(목) D-1 SK주식회사(AX) Tech R&D/Software Engineering",
+      "_raw": "반도체 Utility AX 시스템 전문가 영입 2026년 11월 10일(화) ~ 2026년 12월 31일(목) D-DAY SK주식회사(AX) Tech R&D/Software Engineering",
       "_employmentType": "정규"
     },
     {
       "company": "SK AX",
       "companyId": "skax",
-      "title": "제조 AI · Data 분야 AI Studio(AI/ML DevOps 플랫폼) 개발/운영 PL 영입 D-1 SK주식회사(AX) Tech R&D/Data Engineering",
+      "title": "제조 AI · Data 분야 AI Studio(AI/ML DevOps 플랫폼) 개발/운영 PL 영입 D-DAY SK주식회사(AX) Tech R&D/Data Engineering",
       "department": "",
       "location": "",
       "deadline": "2026-12-31",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262457",
-      "_raw": "제조 AI · Data 분야 AI Studio(AI/ML DevOps 플랫폼) 개발/운영 PL 영입 2026년 11월 10일(화) ~ 2026년 12월 31일(목) D-1 SK주식회사(AX) Tech R&D/Data Engineering",
+      "_raw": "제조 AI · Data 분야 AI Studio(AI/ML DevOps 플랫폼) 개발/운영 PL 영입 2026년 11월 10일(화) ~ 2026년 12월 31일(목) D-DAY SK주식회사(AX) Tech R&D/Data Engineering",
       "_employmentType": "정규"
     },
     {
@@ -125,49 +113,49 @@
     {
       "company": "SKT",
       "companyId": "skt",
-      "title": "이동통신 코어망 장비 개발 및 검증 전문가 D-4 SK텔레콤 Infra/Core Infra",
+      "title": "이동통신 코어망 장비 개발 및 검증 전문가 D-3 SK텔레콤 Infra/Core Infra",
       "department": "",
       "location": "",
       "deadline": "2027-01-03",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262629",
-      "_raw": "이동통신 코어망 장비 개발 및 검증 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-4 SK텔레콤 Infra/Core Infra",
+      "_raw": "이동통신 코어망 장비 개발 및 검증 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-3 SK텔레콤 Infra/Core Infra",
       "_employmentType": "정규"
     },
     {
       "company": "SKT",
       "companyId": "skt",
-      "title": "유선 광통신 네트워크 설계 전문가 D-4 SK텔레콤 Infra/Infra 기술연구/개발",
+      "title": "유선 광통신 네트워크 설계 전문가 D-3 SK텔레콤 Infra/Infra 기술연구/개발",
       "department": "",
       "location": "",
       "deadline": "2027-01-03",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262633",
-      "_raw": "유선 광통신 네트워크 설계 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-4 SK텔레콤 Infra/Infra 기술연구/개발",
+      "_raw": "유선 광통신 네트워크 설계 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-3 SK텔레콤 Infra/Infra 기술연구/개발",
       "_employmentType": "정규"
     },
     {
       "company": "SKT",
       "companyId": "skt",
-      "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가 D-4 SK텔레콤 Tech R&D/Backend 개발",
+      "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가 D-3 SK텔레콤 Tech R&D/Backend 개발",
       "department": "",
       "location": "",
       "deadline": "2027-01-03",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262634",
-      "_raw": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-4 SK텔레콤 Tech R&D/Backend 개발",
+      "_raw": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-3 SK텔레콤 Tech R&D/Backend 개발",
       "_employmentType": "정규"
     },
     {
       "company": "SKT",
       "companyId": "skt",
-      "title": "통신망 보안 진단 및 취약점 분석/대응 전문가 D-4 SK텔레콤 Infra/E2E Infra",
+      "title": "통신망 보안 진단 및 취약점 분석/대응 전문가 D-3 SK텔레콤 Infra/E2E Infra",
       "department": "",
       "location": "",
       "deadline": "2027-01-03",
       "deadlineTime": "",
       "url": "https://www.skcareers.com/Recruit/Detail/R262645",
-      "_raw": "통신망 보안 진단 및 취약점 분석/대응 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-4 SK텔레콤 Infra/E2E Infra",
+      "_raw": "통신망 보안 진단 및 취약점 분석/대응 전문가 2026년 12월 07일(월) ~ 2027년 01월 03일(일) D-3 SK텔레콤 Infra/E2E Infra",
       "_employmentType": "정규"
     },
     {
@@ -215,12 +203,12 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] Technical Architect",
-      "department": "CJ올리브네트웍스 / 프로젝트 TA",
+      "title": "[경력] 네트워크/OT 보안 엔지니어",
+      "department": "CJ올리브네트웍스 / 정보보호(보안)",
       "location": "서울",
       "deadline": "2027-01-05",
       "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -245,12 +233,12 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[경력] 네트워크/OT 보안 엔지니어",
-      "department": "CJ올리브네트웍스 / 정보보호(보안)",
+      "title": "[경력] Technical Architect",
+      "department": "CJ올리브네트웍스 / 프로젝트 TA",
       "location": "서울",
       "deadline": "2027-01-05",
       "deadlineTime": "23:59",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260806039250"
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20260922039598"
     },
     {
       "company": "네이버",
@@ -289,86 +277,6 @@
       "_employmentType": ""
     },
     {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] SRE 경력채용",
-      "department": "",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] 클라우드 인프라 엔지니어 경력채용",
-      "department": "",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[Enterprise부문] AIDC 전기엔지니어 경력채용",
-      "department": "[정보보안센터] 정보보안 컨설팅 및 제안 담당",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용",
-      "department": "",
-      "location": "신입/경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] DevOps(클라우드컴퓨팅) 경력채용",
-      "department": "LG그룹",
-      "location": "경력",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] 클라우드 자동화 엔지니어 경력채용",
-      "department": "",
-      "location": "",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[Enterprise부문] AIDC 기계엔지니어 경력채용",
-      "department": "",
-      "location": "",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
-      "company": "LG U+",
-      "companyId": "lguplus",
-      "title": "[CTO] Application Architect 경력채용",
-      "department": "",
-      "location": "",
-      "deadline": "2027-01-06",
-      "deadlineTime": "16:00",
-      "url": "https://careers.lg.com/channel/detail/lgu/job_openings"
-    },
-    {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
       "title": "[티빙] Ad Tech Backend Engineer 경력채용",
@@ -405,12 +313,12 @@
     {
       "company": "CJ (올리브영/올네/대한통운)",
       "companyId": "cj",
-      "title": "[티빙] 클라우드 보안(Cloud Security) 경력채용",
-      "department": "TVING / IT정보보안",
-      "location": "서울",
+      "title": "[CJ대한통운 리조트부문] 시스템개발운영 경력사원 모집(여주)",
+      "department": "CJ대한통운 / 시스템 개발/운영",
+      "location": "여주",
       "deadline": "2027-01-17",
-      "deadlineTime": "23:00",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261118040639"
+      "deadlineTime": "23:59",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=8886"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
@@ -421,6 +329,16 @@
       "deadline": "2027-01-17",
       "deadlineTime": "23:00",
       "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261028040604"
+    },
+    {
+      "company": "CJ (올리브영/올네/대한통운)",
+      "companyId": "cj",
+      "title": "[티빙] 클라우드 보안(Cloud Security) 경력채용",
+      "department": "TVING / IT정보보안",
+      "location": "서울",
+      "deadline": "2027-01-17",
+      "deadlineTime": "23:00",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo?zz_jo_num=J20261118040639"
     },
     {
       "company": "CJ (올리브영/올네/대한통운)",
